@@ -52,11 +52,11 @@ In case it wasn't clear yet, the plugin system is 100% written in Java. It is su
 
 There is a demo host, class `SimpleHost` in `ch.tachyon.tunnel.demo.host`; and some demo plugins in project `ch.tachyon.tunnel.demo.plugin`. To use them:
 
-- Create a .jar of the demo plugins from Eclipse, using `Demo-Plugin.jardesc`. This will create `Demo-PLugins.jar`
+- Create a .jar of the demo plugins from Eclipse, using `Demo-Plugin.jardesc`. This will create `Demo-Plugins.jar`
 - Start `SimpleHost` as a Java application
 - It opens a basic GUI. In "Plugin Bundle", choose the .jar file created in the first step
-- It should show three demo plugins: "FFT Equalizer", "Resample" and "Time Stretching"
-- Choose input and output audio files, and click "Transform..."
+- It should show three demo plugins in the drop-down: "FFT Equalizer", "Resample" and "Time Stretching"
+- Choose one of the plugin, the input and output audio files, and click "Transform..."
 - A second window opens with the selected plugin's parameters. Choose them and click "Ok" to process.
 
 Limitations:
@@ -64,7 +64,7 @@ Limitations:
 - The GUI is always rendered in a separate dialog
 - A "random access" interface was started but never really implemented
 - Over-engineering at various places, especially `IProcessingInfo` stuff
-- Multi-core support exist but is quite limited and not fully stable
+- Multi-core support exists but is quite limited and not fully stable
 - Probably many many other things... this project was stopped as soon as I had what I needed for other projects that I was more motivated to do... As such this project is no longer active.
 
 
@@ -82,7 +82,7 @@ This is a fork of [tritonus](https://www.tritonus.org/) with the following main 
 
 For more details, see `src/README.txt` in the `tritonus-tachyon` subproject.
 
-There are basic JUnit tests in `ch.tachyon.tritonus.test`. They must be launched with `-Dffmpeg.path=<path to ffmpeg>`, because they use `ffmpeg` to check the results.
+There are basic JUnit tests (only for new and modified stuff) in `ch.tachyon.tritonus.test`. They must be launched with `-Dffmpeg.path=<path to ffmpeg>`, because they use `ffmpeg` to check the results.
 
 
 ### OPUS SPI
